@@ -1,0 +1,159 @@
+.container{
+    animation-name: motion;
+    animation-duration:7s;
+    animation-delay: 0s;
+}
+.box1{
+    border: solid 1px black;
+    height: 200px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(240, 236, 25);
+}
+.box2{
+    border: solid 1px black;
+    height: 100px;
+    width: 100px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(255, 185, 9);
+    animation-name: motion1;
+    animation-duration:7s;
+    animation-delay: 8s;
+}
+.box3{
+    border: solid 1px black;
+    height: 50px;
+    width: 50px;
+    background: rgb(42, 165, 85);
+    animation-name: motion2;
+    animation-duration:7s;
+    animation-delay: 16s;
+}
+
+@keyframes motion {
+    0%{
+        position: relative;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+    }
+    25%{
+        position: relative;
+        top: 0;
+        bottom: 0;
+        left: 300px;
+        right: 0;
+
+    }
+    50%{
+         position: relative;
+        top: 300px;
+        bottom: 0;
+        left: 300px;
+        right: 0;
+
+    }
+     75%{
+         position: relative;
+        top: 300px;
+        bottom: 0;
+        left: 0;
+        right: 300px;
+    }
+    100%{
+        position: relative;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+    }
+    
+
+}
+@keyframes motion1 {
+    0%{
+        position: relative;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+    }
+    25%{
+        position: relative;
+        top: 0;
+        bottom: 0;
+        left: 300px;
+        right: 0;
+
+    }
+    50%{
+         position: relative;
+        top: 300px;
+        bottom: 0;
+        left: 300px;
+        right: 0;
+
+    }
+     75%{
+         position: relative;
+        top: 300px;
+        bottom: 0;
+        left: 0;
+        right: 300px;
+    }
+    100%{
+        position: relative;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+    }
+    
+
+}
+@keyframes motion2 {
+    0%{
+        position: relative;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+    }
+    25%{
+        position: relative;
+        top: 0;
+        bottom: 0;
+        left: 300px;
+        right: 0;
+
+    }
+    50%{
+         position: relative;
+        top: 300px;
+        bottom: 0;
+        left: 300px;
+        right: 0;
+
+    }
+     75%{
+         position: relative;
+        top: 300px;
+        bottom: 0;
+        left: 0;
+        right: 300px;
+    }
+    100%{
+        position: relative;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+    }
+    
+
+}

@@ -1,0 +1,22 @@
+form{
+    border:1px solid black;
+    width:50%;
+    margin:auto;
+    margin-top: 20vh;
+    padding:2vw 10vh;
+}
+input {
+    display:block;
+    margin:50px auto;
+    width:40%;
+    height:5vh;     
+}
+
+
+
+button{
+    display:block;
+    margin:auto;
+    width:10%;
+    height:5vh;
+}

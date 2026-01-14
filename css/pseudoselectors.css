@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: linear-gradient(rgb(164, 164, 242), rgb(9, 255, 29));
+}
+h1{
+    text-align: center;
+    font-weight: bold;
+
+}
+
+button , a{
+    height:50px;
+    width:150px;
+    display: block;
+    margin: auto;
+    margin-top: 10vh;
+    font-size: 18px;
+    border-radius: 50%;
+    cursor:pointer;
+    border: transparent;
+    background-color: transparent;
+    margin-bottom: 5vh;
+   
+
+}
+
+button:hover{
+    background-color: lightgreen;
+    font-weight: bold;
+}
+
+button:active{
+    background-color: rgb(9, 202, 250);
+    color: white;
+    transform: scale(.8);
+}
+
+a{
+    color: black;
+    padding-top: 15px;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+a:hover{
+      background-color: lightgreen;
+    font-weight: bold;
+}
+
+a:active{
+    background-color: rgb(9, 202, 250);
+    color: white;
+    transform: scale(.8);
+}
+
+.as{
+    height:150px;
+    width: 150px;
+    margin:auto;
+    background-color: lightseagreen;
+}
+
+.as:hover{
+    background-image:repeating-radial-gradient(green 3% , blue, yellow, red 5%);
+    height:100px;
+    width: 100px;
+    border-radius: 50%;
+}
+
+.as:active{
+    background-color: orange;
+   
+}
+
+input{
+    display: block;
+    margin: 5vh auto;
+    height: 40px;
+    width: 200px;
+    font-size: 18px;
+    border:none;
+    border-bottom: solid 2px blue;
+    padding:15px;
+    background-color: transparent;
+}
+
+input:focus{
+    /* border-bottom: solid 2px red; */
+    outline: none;
+    background-color: black;
+    color: limegreen;
+}
+
+input::placeholder{
+    font-size: 16px;
+    color: gray;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.para{
+    text-align:justify;
+    width: 60%;
+    margin: auto;
+    font-size: 20px;
+
+}
+
+.para::first-letter{
+    font-size: 40px;
+    font-weight: bold;
+    color: orange;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.para::first-line{
+    font-size: 22px;
+    font-weight: bold;
+    color: blue;
+}
+
+.para::selection{
+    background-color: black;
+    color: rgb(10, 248, 61);
+
+}
+
+.pa{
+    border:solid 2px black;
+    height: auto;
+    text-align: justify;
+    width: 60%;
+    margin: auto;
+    margin-top: 10vh;
+    margin-bottom: 18vh;
+}
+
+.pa:hover{
+    border: solid 4px red;
+    padding: 10px;
+    background-color: black;
+    color: rgb(9, 250, 9);
+    
+}
+
+.pa::before{
+    content: '******';
+    margin-right: 10px;
+}
+.pa::after{
+    content: '******';
+    color: rgb(8, 8, 247);
+}

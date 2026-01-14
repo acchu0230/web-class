@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    text-align: center;
+    background-color: rgb(4, 4, 244);
+    height: 10vh;
+    width: 100%;
+    position: fixed;
+    top:0;
+}
+.p1{
+    margin-top: 10vh;
+    text-align: justify;
+}
+h2{
+    text-align: center;
+    background-color: yellow;
+    height: 10vh;
+    position: sticky;
+    top:10vh;
+}
+
+.h{
+    background-color: aquamarine;
+}

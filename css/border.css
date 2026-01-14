@@ -1,0 +1,33 @@
+body {
+   background-color: aqua;
+}
+
+h1{
+    text-align: center;
+    text-decoration: underline;
+}
+
+#par{
+    text-align: justify;
+    border-style:dashed;
+    border-width:26px;
+    border-radius: 55px;
+    border-color:rgb(159, 159, 227);
+    background-color: wheat;
+    
+}
+
+#par1{
+    text-align: justify;
+    border-top-style: double;
+    border-bottom-style: dashed;
+    border-left-style:solid;
+    border-right-style: dotted;
+    border-width:8px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 25px;
+    border-bottom-left-radius: 35px;
+    border-bottom-right-radius: 45px;
+    border-color: blueviolet;
+    background-color: lime;
+}

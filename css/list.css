@@ -1,0 +1,48 @@
+*{
+    margin: 0 ;  padding: 0;
+}
+
+ul{
+    list-style: none;
+    list-style-position: inside;
+    margin-left: 150px;
+    margin-top: 10vh;
+    /* list-style-image: linear-gradient(orange, yellow , green); */
+    font-size: 35px;
+}
+
+li::before{
+    content: "👉";
+    margin-right: 15px;
+}
+
+li::after{
+    content: "👈 ";
+    margin-left: 15px;
+    
+}
+
+li:nth-child(odd){
+    color: orange;
+}
+
+li:nth-child(even){
+    color: green;
+    
+}
+
+li:hover{
+    color: blue;
+    font-size: 40px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.h{
+    text-align: center;
+    margin-top: 5vh;
+    font-size: 400px;
+    
+}
+
+

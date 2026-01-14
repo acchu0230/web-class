@@ -1,0 +1,116 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+.containermain{
+    background-color: rgb(255, 255, 255);
+    /* position: relative; */
+    height:100px;
+    width:100px;
+    display:flex;
+    margin:auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    /* border:1px solid white; */
+    background: conic-gradient(from 0deg, #111111, #fafbfb);
+    height:100px;
+    width:100px;
+    position:absolute;
+    border-radius: 50%;
+    animation: rotate 5s linear infinite reverse;
+}
+
+
+.loader{
+    /* border:2px solid rgb(10, 10, 10); */
+    position:relative;
+    height:80%;
+    width:80%;
+    border-radius:50%;
+    background-color: #fbf9f9;;
+    z-index: 1;
+    text-align: center;
+    color:white;
+    display:flex;
+    justify-content: center;
+}
+
+.loader p{
+    color: black;
+   font-size: 10px;
+    align-self: center;
+}
+
+
+
+/* loader normal */
+.contain{
+    /* border:1px solid black; */
+    height:150px;
+    width:150px;
+    display:flex;
+    margin:auto;
+    /* align-items: center;
+    justify-content: center; */
+}
+
+.cir{
+    /* border:1px solid black; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:100%;
+    width:100%;
+    border-radius: 50%;
+    background:repeating-conic-gradient( #111111, #fafbfb,#111111 10% );
+
+    animation: r1 5s linear infinite reverse;
+}
+
+.cir1{
+    /* border: 1px solid black; */
+    height:80%;
+    width:80%;
+    border-radius: 50%;
+    background-color: white;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+    animation: r2 5s linear infinite reverse;
+}
+
+@keyframes r1 {
+        0%{
+        transform: rotate(0deg);
+    }
+        100%{
+        transform: rotate(360deg);
+    }
+    
+}
+
+@keyframes r2 {
+        0%{
+            transform: rotate(360deg);
+       
+    }
+        100%{
+         transform: rotate(0deg);
+    }
+    
+}
+@keyframes rotate{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}

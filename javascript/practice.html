@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./practice.css">
+</head>
+<body>
+    <form onsubmit="valideform(event)">
+        <input type="text" placeholder="Enter Name"><br>
+        <input type="text" placeholder="Enter password"><br>
+        <button>
+            Sumbmit
+        </button>
+    </form>
+
+    
+    <h1 id="otp"></h1>
+    <button onclick="genotp()">generate OTP</button>
+    <form onsubmit="validateotp(event)">
+        <input type="text" placeholder="enter otp">
+        <button>
+            validate
+        </button>
+    </form>
+<br><br>
+
+    <table border="2px">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td colspan="3">1</td>
+            <td colspan="3">dinga</td>
+        </tr>
+        <tr>
+            <td colspan="3">2</td>
+            <td colspan="3">dingi</td>
+        </tr>
+    </table>
+
+    <script src="./practice.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            background:image("./assets/images/bg.png");
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center;">Form</h1>
+    <form style=" text-align: left; border:2px solid black; padding:20px; width: 300px;" METHOD="get" >
+    <label>UserName </label><input type="text" placeholder="Enter Name" maxlength="6" minlength="3" size="15" value="" required name="Name">
+    <br><br>
+    <label>Password </label><input type="password" placeholder="Enter Password" maxlength="8" minlength="4" size="15" value="" required name="Password">
+    <br><br>
+
+    <label>Email </label><input type="email" placeholder="Enter Email" required name="email">
+    <br><br>
+    <label>Number </label><input type="number" placeholder="enter number" required name="number">
+    <br><br>
+
+    <textarea cols="20" rows="10" placeholder="address"></textarea>
+    <br><br>
+        <p>Select cities</p>
+     <datalist id="cities">
+        <option>Bangalore</option>
+        <option>mangalore</option>
+        <option>mysore</option>
+        <option>shivmogga</option>
+        <option>hubli</option>
+        <option>belgaum</option>
+        <option>dharvad</option>
+        <option>bagalkot</option>
+    </datalist>
+    <input  type="text" list="cities">
+    <br><br>
+
+    <select>
+        <option value="">Select car</option>
+        <option value="volvo">volvo</option>
+        <option value="audi">audi</option>
+        <option value="bmw">bmw</option>
+    </select>
+    <br><br>
+
+     <select multiple>
+        <option value="">Select car</option>
+        <option value="volvo">volvo</option>
+        <option value="audi">audi</option>
+        <option value="bmw">bmw</option>
+    </select>
+    <br><br>
+
+   
+
+    <input type="file" accept=".pdf , .jpg , " multiple><br><br>
+
+    <input type="checkbox" name="vehicle">
+    <label> Accpt Terms</label><br><br>
+
+    <input type="radio" name="Gender" value="Male">
+    <label >Male</label><br><br>
+    <input type="radio" name="Gender" value="Female">
+    <label>Female</label><br><br>
+
+
+    <input type="submit" value="Submit">
+</form>
+</body>
+</html>

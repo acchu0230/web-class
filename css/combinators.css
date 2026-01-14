@@ -1,0 +1,23 @@
+
+/* Desecendent selector*/
+div p{
+    color: blue;
+}
+
+/* Child selector */
+div > p{
+   background-color: rgb(255, 196, 0);
+}
+
+/* Adjacent sibling selector */
+
+div + p{
+    color:red;
+}
+
+/* General sibling selector */
+div ~ p
+{
+    font-weight: bold;
+    text-decoration: underline;
+}

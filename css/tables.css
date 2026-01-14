@@ -1,0 +1,44 @@
+table , th , td {
+    border: solid black 5px;
+}
+
+table {
+    border-collapse: collapse;
+    margin:2vh auto;
+    width: 150vh;
+    height: 50vh;
+    padding: auto;
+
+    
+
+}
+
+td{
+    text-align: center;
+    font-weight: bold;
+}
+
+tr :nth-child(even) {
+    color: pink;
+}
+
+tr :nth-child(odd) {
+    color: lightblue;
+}
+
+.container{
+    padding:6vh 1vw;
+    border:solid black 5px;
+    width:50vw;
+    display: block;
+    margin: 5vh auto;
+}
+.container input , .container button{
+    display: block;
+     padding:1.8vh 1vw;
+    width: 20vw;
+    height: 8vh;
+    margin: 2vh;
+    font-size: 1.5rem;
+    margin: auto;
+}

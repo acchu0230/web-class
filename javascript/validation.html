@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./validation.css">
+</head>
+<body>
+    <form onsubmit="handlesub(event)">
+        <input type="text" placeholder="Email">
+        <input type="password" placeholder="password">
+        <div id="error"></div>
+        <button>Sumbmit</button>
+    </form>
+<hr>
+    <form onsubmit="valid(event)">
+        <input type="text" placeholder="Email">
+        <input type="password" placeholder="password">
+        <div id="error"></div>
+        <button>Sumbmit</button>
+    </form>
+
+    <script src="./validation.js"></script>
+</body>
+</html>

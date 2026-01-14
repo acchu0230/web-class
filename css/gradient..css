@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    text-align: center;
+    background-image: linear-gradient(rgb(160, 160, 218) , pink , lime);
+    height: 10vh;
+    display: block;
+    justify-content: center;
+}
+
+h2{
+    text-align: center;
+    /* background-image: linear-gradient(rgb(160, 160, 218) , pink , lime); */
+   
+    width: 100%;
+    display: block;
+    justify-content: center;
+    margin-top: 10vh;
+    margin-bottom: 10vh;
+}
+.header{
+    /* border: solid 1px black; */
+    display: flex;
+    justify-content: space-around
+    
+}
+
+.l1{
+    height:150px;
+    width:150px;
+    background-image: linear-gradient(to top, rgb(248, 12, 201), rgb(12, 242, 219), green);
+
+}
+
+.l2{
+    height:150px;
+    width:150px;
+    background-image: linear-gradient(to right, rgb(248, 12, 201), rgb(12, 242, 219), green);
+}
+.l3{
+    height:150px;
+    width:150px;
+    background-image: linear-gradient(to bottom, rgb(248, 12, 201), rgb(12, 242, 219), green);
+}
+
+.r1{
+    height:150px;
+    width:150px;
+   
+    background-image: radial-gradient(yellow,orange,rgb(254, 80, 11));
+}
+
+.r2{
+    height:150px;
+    width:150px;
+   
+    background-image: radial-gradient(circle at top, yellow, orange, rgb(254, 80, 11));
+}
+
+.r3{
+    height:150px;
+    width:150px;
+    background-image: radial-gradient(circle at bottom, yellow, orange, rgb(254, 80, 11));
+}
+
+.c1{
+    height:150px;
+    width:150px;
+    background-image: conic-gradient(red, yellow, lime, aqua, blue, magenta, red);
+}
+
+.c2{
+    height:150px;
+    width:150px;
+    border-radius: 50%;
+    background-image: conic-gradient(from 90deg at center, red, yellow, lime, aqua, blue, magenta, red);
+}

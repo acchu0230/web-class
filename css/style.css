@@ -1,0 +1,51 @@
+body{
+
+    background-color: antiquewhite;
+    background-image: url(../assets/images/giphy.gif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    align-items: center;
+}
+
+img{
+    width: 30px;
+    height: 20px;
+    border-radius: 20px;
+}
+
+#ab{
+    color:rgb(248, 6, 171);
+    font-family:Arial, Helvetica, sans-serif;
+    
+}
+
+.ab{
+    color:rgb(6, 248, 50);
+    font-family:Arial, Helvetica, sans-serif;
+    
+}
+
+input[type="text"]{
+    border:3px dashed rgb(14, 133, 244);
+    background-color: transparent;
+    width: 200px;
+    height: 30px;
+    border-radius: 10px;
+    
+}
+
+input[type="password"]{
+    border:3px solid rgb(244, 14, 197);
+    background-color: transparent;
+    width: 200px;
+    height: 30px;
+    border-radius: 10px;
+}
+
+*{
+    text-align: center;
+    padding: 10px;
+}
+
+
